@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgriSense – Smart Crop Profit Intelligence System</title>
+    <meta name="description" content="Predict crop prices and store crops smartly to increase profits with AgriSense.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-content">
+            <div class="logo">
+                <div class="logo-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM11 19.93C7.06 19.43 4 16.05 4 12C4 7.95 7.06 4.57 11 4.07V19.93ZM13 4.07C16.94 4.57 20 7.95 20 12C20 16.05 16.94 19.43 13 19.93V4.07Z" fill="var(--primary)"/>
+                        <path d="M12 6C10.9 6 10 6.9 10 8V16C10 17.1 10.9 18 12 18C13.1 18 14 17.1 14 16V8C14 6.9 13.1 6 12 6Z" fill="var(--primary-light)"/>
+                    </svg>
+                </div>
+                <span>AgriSense</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#problem-solution">Solutions</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#how-it-works">How It Works</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <a href="dashboard.html" class="btn btn-primary">Join Now</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="hero">
+        <!-- The background image will be set via CSS, but we can also use an img tag and object-fit -->
+        <div class="hero-bg">
+            <img src="assets/agrisense_hero.png" alt="Smart Farm" id="heroImage" onerror="this.src='https://images.unsplash.com/photo-1628102491629-77858ab232ee?q=80&w=2600&auto=format&fit=crop';">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container hero-content">
+            <div class="hero-text glass-panel reveal">
+                <div class="badge">Innovation in Agriculture</div>
+                <h1>Smart Crop Profit <span class="text-gradient">Intelligence System</span></h1>
+                <p>Predict crop prices with AI and store crops smartly using our portable cold storage containers delivered directly to your farm. Stop selling at low prices and start maximizing your profits.</p>
+                <div class="hero-actions">
+                    <a href="dashboard.html" class="btn btn-primary pulse-btn">Get Started</a>
+                    <a href="#how-it-works" class="btn btn-secondary glass-btn">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Problem & Solution Section -->
+    <section class="section problem-solution" id="problem-solution">
+        <div class="container gap-lg">
+            <div class="grid-2 align-center">
+                <div class="problem-card glass-panel dark reveal">
+                    <div class="icon-wrap danger">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
+                    </div>
+                    <h2>The Problem</h2>
+                    <p>Farmers face immense losses worldwide due to unexpected market price drops during harvest season and a severe lack of nearby, reliable cold storage facilities. Perishable crops rot, or are sold for pennies just to get rid of them.</p>
+                </div>
+                
+                <div class="solution-card glass-panel accent reveal delay-1">
+                    <div class="icon-wrap success">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"></path></svg>
+                    </div>
+                    <h2>The AgriSense Solution</h2>
+                    <p>We combine cutting-edge <strong>AI Price Prediction</strong> with on-demand <strong>Portable Cold Storage booking</strong>. Know exactly when to sell and when to wait. When prices are low, simply book a container, store your produce at the farm, and sell when the market recovers.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section features" id="features">
+        <div class="container">
+            <div class="section-title text-center reveal">
+                <span class="badge">Capabilities</span>
+                <h2>Smarter Farming, Defined</h2>
+                <p>Everything you need to secure your harvest and profits.</p>
+            </div>
+            
+            <div class="feature-grid mt-lg">
+                <!-- Feature 1 -->
+                <div class="feature-card glass-panel reveal">
+                    <div class="feature-image-wrapper">
+                        <img src="assets/feature_ai.png" alt="AI Prediction" onerror="this.src='https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=800&auto=format&fit=crop';">
+                    </div>
+                    <div class="feature-content">
+                        <div class="icon-wrap primary">M</div>
+                        <h3>AI Crop Price Prediction</h3>
+                        <p>Our algorithms analyze global and local market trends to predict future crop prices with high accuracy.</p>
+                    </div>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="feature-card glass-panel reveal delay-1">
+                    <div class="feature-image-wrapper">
+                        <img src="assets/feature_storage.png" alt="Portable Cold Storage" onerror="this.src='https://images.unsplash.com/photo-1586528116311-ad8ed7450943?q=80&w=800&auto=format&fit=crop';">
+                    </div>
+                    <div class="feature-content">
+                        <div class="icon-wrap primary">S</div>
+                        <h3>Portable Cold Storage</h3>
+                        <p>We deliver solar-powered, smart cold storage containers right to your farm or home to preserve your crops instantly.</p>
+                    </div>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="feature-card glass-panel reveal delay-2">
+                    <div class="feature-content">
+                        <div class="icon-wrap primary">B</div>
+                        <h3>Easy Container Booking</h3>
+                        <p>Book a container via our app in seconds. Track delivery, monitor container temperature, and manage storage duration effortlessly.</p>
+                    </div>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="feature-card glass-panel reveal">
+                    <div class="feature-content">
+                        <div class="icon-wrap primary">F</div>
+                        <h3>Farmer Friendly Interface</h3>
+                        <p>Designed with farmers in mind. Simple, intuitive layouts, voice assistance options, and multi-language support.</p>
+                    </div>
+                </div>
+
+                <!-- Feature 5 -->
+                <div class="feature-card glass-panel reveal delay-1 col-span-2-sm">
+                    <div class="feature-content horizontal">
+                        <div class="icon-wrap primary">I</div>
+                        <div>
+                            <h3>Smart Sell or Store Suggestions</h3>
+                            <p>AgriSense automatically compares current prices with predicted future prices minus the storage cost, explicitly telling you if you should sell now or store for later.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="section benefits" id="benefits">
+        <div class="container gap-lg">
+            <div class="grid-2 align-center">
+                <div class="benefits-image reveal">
+                    <div class="glass-orb orb-1"></div>
+                    <div class="glass-orb orb-2"></div>
+                    <div class="stats-card glass-panel floating">
+                        <span class="stat-number text-gradient">+40%</span>
+                        <span class="stat-text">Average Profit Increase</span>
+                    </div>
+                </div>
+                <div class="benefits-content reveal delay-1">
+                    <span class="badge">Why AgriSense</span>
+                    <h2>Reclaim Your Hard-Earned Value</h2>
+                    <ul class="benefits-list mt-md">
+                        <li>
+                            <svg width="24" height="24" fill="none" stroke="var(--primary)"><path d="M5 13l4 4L19 7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            <div>
+                                <strong>Increase Farmer Income</strong>
+                                <p>Sell when prices peak, not when the market is flooded.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <svg width="24" height="24" fill="none" stroke="var(--primary)"><path d="M5 13l4 4L19 7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            <div>
+                                <strong>Reduce Crop Losses</strong>
+                                <p>Prevent post-harvest rotting by securing climate-controlled spaces instantly.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <svg width="24" height="24" fill="none" stroke="var(--primary)"><path d="M5 13l4 4L19 7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            <div>
+                                <strong>Save Transport Cost</strong>
+                                <p>We bring the storage to you. No need to haul produce back and forth.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <svg width="24" height="24" fill="none" stroke="var(--primary)"><path d="M5 13l4 4L19 7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            <div>
+                                <strong>Improve Decision Making</strong>
+                                <p>Act on deep data intelligence, replacing guesswork with confidence.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="section how-it-works" id="how-it-works">
+        <div class="container">
+            <div class="section-title text-center reveal">
+                <span class="badge">Workflow</span>
+                <h2>Four Steps to Maximum Profit</h2>
+            </div>
+            
+            <div class="steps-container mt-lg">
+                <div class="step reveal">
+                    <div class="step-number">01</div>
+                    <div class="step-content glass-panel">
+                        <h3>Enter Crop Details</h3>
+                        <p>Input your crop type, harvest volume, and location into the AgriSense platform.</p>
+                    </div>
+                </div>
+                <div class="step-connector reveal delay-1"></div>
+                
+                <div class="step reveal delay-1">
+                    <div class="step-number fill">02</div>
+                    <div class="step-content glass-panel primary-border">
+                        <h3>AI Predicts Price</h3>
+                        <p>Our intelligence engine models the next 30-90 days, showing your profit trajectory.</p>
+                    </div>
+                </div>
+                <div class="step-connector reveal delay-2"></div>
+
+                <div class="step reveal delay-2">
+                    <div class="step-number">03</div>
+                    <div class="step-content glass-panel">
+                        <h3>Book Container</h3>
+                        <p>Request an immediate drop-off of an advanced cold-storage pod directly to your farm.</p>
+                    </div>
+                </div>
+                <div class="step-connector reveal delay-3"></div>
+
+                <div class="step reveal delay-3">
+                    <div class="step-number">04</div>
+                    <div class="step-content glass-panel">
+                        <h3>Sell at Better Price</h3>
+                        <p>Store safely until the AI alerts you of the peak market price, then sell for higher margins.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & CTA Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="contact-card glass-panel dark reveal">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h2>Ready to transform your agricultural business?</h2>
+                        <p>Join thousands of farmers protecting their yields and boosting their income.</p>
+                        <div class="contact-details mt-md">
+                            <div class="detail-item">
+                                <span class="label">Startup Name</span>
+                                <strong>AgriSense</strong>
+                            </div>
+                            <div class="detail-item">
+                                <span class="label">Email Us</span>
+                                <a href="mailto:agrisense@gmail.com" class="email-link">agrisense@gmail.com</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-form">
+                        <h3>Join AgriSense Today</h3>
+                        <form id="waitlistForm">
+                            <input type="text" placeholder="Your Name" required class="input-field">
+                            <input type="email" placeholder="Your Email Address" required class="input-field">
+                            <input type="tel" placeholder="Phone Number (Optional)" class="input-field">
+                            <button type="submit" class="btn btn-primary w-full pulse-btn">Get Started Now</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-logo">AgriSense</div>
+            <p>&copy; 2026 AgriSense. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

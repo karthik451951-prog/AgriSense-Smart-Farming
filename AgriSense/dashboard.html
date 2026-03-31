@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - AgriSense</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="dashboard.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="dashboard-layout">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <a href="index.html" class="logo" style="text-decoration:none;">AgriSense</a>
+            <nav class="side-nav">
+                <a href="#overview" class="active"><span class="icon">📊</span> Overview</a>
+                <a href="#prediction"><span class="icon">📈</span> AI Prediction</a>
+                <a href="#booking"><span class="icon">❄️</span> Cold Storage</a>
+                <a href="#alerts"><span class="icon">🔔</span> Market Alerts</a>
+                <a href="#settings"><span class="icon">⚙️</span> Settings</a>
+            </nav>
+            <div class="user-profile">
+                <div class="avatar">JD</div>
+                <div class="info">
+                    <strong>John Doe</strong>
+                    <span>Premium Farmer</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="topbar">
+                <h2>Welcome back, John!</h2>
+                <div class="actions">
+                    <button class="btn btn-outline">🔔 Notifications (1)</button>
+                    <a href="index.html" class="btn btn-primary">Logout</a>
+                </div>
+            </header>
+
+            <div class="content-wrapper">
+                <!-- Overview Cards -->
+                <div class="stats-grid">
+                    <div class="stat-card glass-panel">
+                        <h3>Active Storage Units</h3>
+                        <div class="value">2 Units</div>
+                        <p class="trend positive">+1 from last month</p>
+                    </div>
+                    <div class="stat-card glass-panel">
+                        <h3>Predicted Extra Profit</h3>
+                        <div class="value">$4,250</div>
+                        <p class="trend positive">Based on current holds</p>
+                    </div>
+                    <div class="stat-card glass-panel">
+                        <h3>Market Alerts</h3>
+                        <div class="value attention">1 Alert</div>
+                        <p class="trend">Wheat prices peaking in 5 days</p>
+                    </div>
+                </div>
+
+                <!-- Main Widgets -->
+                <div class="widgets-grid">
+                    <!-- Graph -->
+                    <div class="widget glass-panel col-span-2">
+                        <div class="widget-header">
+                            <h3>AI Crop Price Forecast (Next 30 Days)</h3>
+                            <select class="input-select" style="width:auto;">
+                                <option>Soybeans</option>
+                                <option>Wheat</option>
+                                <option>Corn</option>
+                            </select>
+                        </div>
+                        <div class="chart-container">
+                            <canvas id="predictionChart"></canvas>
+                        </div>
+                    </div>
+
+                    <!-- Booking Widget -->
+                    <div class="widget glass-panel">
+                        <h3>Book Cold Storage</h3>
+                        <p style="color:var(--text-muted); font-size:0.9rem; margin-bottom:1rem;">Need immediate storage? Request a drop-off.</p>
+                        <form class="booking-form" onsubmit="event.preventDefault(); alert('Booking Confirmed! ETA: 4 Hours');">
+                            <div class="form-group">
+                                <label>Crop Type & Volume</label>
+                                <select class="input-select">
+                                    <option>Soybeans (20 tons)</option>
+                                    <option>Wheat (50 tons)</option>
+                                    <option>Apples (15 tons)</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Container Size</label>
+                                <select class="input-select">
+                                    <option>Standard (20ft)</option>
+                                    <option>Large (40ft)</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Expected Duration</label>
+                                <select class="input-select">
+                                    <option>1 Week</option>
+                                    <option>1 Month</option>
+                                    <option>3 Months</option>
+                                </select>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-full mt-md">Request Drop-off</button>
+                        </form>
+                    </div>
+                </div>
+                
+                <!-- Active Containers List -->
+                <div class="widget glass-panel mt-lg" style="margin-bottom: 2rem;">
+                    <h3>Your Active Containers</h3>
+                    <div style="overflow-x: auto;">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Container ID</th>
+                                    <th>Contents</th>
+                                    <th>Internal Temp</th>
+                                    <th>Location</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>#AG-2049</td>
+                                    <td>Soybeans (15t)</td>
+                                    <td><span class="temp perfect">4.0°C</span></td>
+                                    <td>North Field Sector 2</td>
+                                    <td><span class="badge active">Active Monitoring</span></td>
+                                </tr>
+                                <tr>
+                                    <td>#AG-1922</td>
+                                    <td>Apples (5t)</td>
+                                    <td><span class="temp perfect">2.5°C</span></td>
+                                    <td>Home Farm Storage Area</td>
+                                    <td><span class="badge active">Active Monitoring</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+    </div>
+    <script src="dashboard.js"></script>
+</body>
+</html>
